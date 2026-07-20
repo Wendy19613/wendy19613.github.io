@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wendy 的个人介绍网站" />
+  <title>Wendy | Personal Website</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      color: #2b0b0b;
+      background: #fff7f7;
+      line-height: 1.7;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 8%;
+      background: rgba(132, 0, 20, 0.96);
+      color: white;
+      box-shadow: 0 4px 16px rgba(80,0,0,.18);
+    }
+    nav .logo { font-size: 22px; font-weight: 700; letter-spacing: 2px; }
+    nav a { color: white; text-decoration: none; margin-left: 22px; font-size: 14px; }
+    .hero {
+      min-height: 88vh;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 50px;
+      padding: 70px 10%;
+      background: linear-gradient(135deg, #7d0017 0%, #c51f3d 56%, #fff0f2 56%);
+    }
+    .hero-text { color: white; }
+    .hero-text .small { text-transform: uppercase; letter-spacing: 4px; opacity: .85; }
+    .hero h1 { font-size: clamp(46px, 7vw, 88px); line-height: 1; margin: 16px 0; }
+    .hero h2 { font-size: clamp(20px, 3vw, 31px); font-weight: 400; margin-bottom: 22px; }
+    .hero p { max-width: 610px; font-size: 17px; opacity: .94; }
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 13px 27px;
+      border-radius: 999px;
+      color: #8a0019;
+      background: white;
+      text-decoration: none;
+      font-weight: 700;
+      box-shadow: 0 10px 25px rgba(60,0,0,.2);
+    }
+    .portrait {
+      width: min(430px, 100%);
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 28px;
+      border: 8px solid rgba(255,255,255,.8);
+      box-shadow: 0 22px 55px rgba(69,0,8,.28);
+      justify-self: center;
+    }
+    section { padding: 82px 10%; }
+    .section-title { text-align: center; margin-bottom: 42px; }
+    .section-title h2 { font-size: 36px; color: #8a0019; }
+    .section-title div { width: 60px; height: 4px; background: #c51f3d; margin: 12px auto; border-radius: 10px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(104,0,15,.09);
+      border-top: 5px solid #b20b2b;
+    }
+    .card h3 { color: #92001d; margin-bottom: 11px; }
+    .about { background: white; }
+    .about-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-size: 18px;
+    }
+    .contact {
+      background: linear-gradient(135deg, #7d0017, #b20b2b);
+      color: white;
+      text-align: center;
+    }
+    .contact h2 { font-size: 36px; margin-bottom: 14px; }
+    .contact-number { font-size: 27px; font-weight: 700; margin-top: 17px; }
+    footer { text-align: center; padding: 22px; background: #360008; color: #f6dfe3; font-size: 14px; }
+    @media (max-width: 800px) {
+      nav .links { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 55px 7%; background: linear-gradient(160deg, #7d0017 0%, #c51f3d 55%, #fff0f2 55%); }
+      .hero-text { text-align: center; }
+      .hero p { margin: auto; }
+      .portrait { width: min(360px, 92%); }
+      section { padding: 65px 7%; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">WENDY</div>
+    <div class="links">
+      <a href="#about">关于我</a>
+      <a href="#experience">个人经历</a>
+      <a href="#contact">联系方式</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <div class="small">Welcome to my personal website</div>
+      <h1>Wendy</h1>
+      <h2>KL / SG · Accounting & Global Wholesale</h2>
+      <p>专注于全球批发在线商店，同时拥有贸易公司会计工作经验。以专业、认真和持续成长的态度，经营事业与生活。</p>
+      <a class="button" href="#about">了解更多</a>
+    </div>
+    <img class="portrait" src="wendy.jpg" alt="Wendy portrait" />
+  </header>
+
+  <section id="about" class="about">
+    <div class="section-title">
+      <h2>关于我</h2><div></div>
+    </div>
+    <div class="about-content">
+      <p>你好，我是 Wendy，目前生活于吉隆坡与新加坡。我从事全球批发在线商店业务，并拥有会计及贸易行业背景。我重视诚信、效率与长期合作，也希望通过不断学习，创造更具价值的事业。</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="section-title">
+      <h2>个人经历</h2><div></div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>目前工作</h3>
+        <p>经营全球批发在线商店，服务不同地区的客户与合作伙伴。</p>
+      </div>
+      <div class="card">
+        <h3>教育经历</h3>
+        <p>马来亚大学会计学硕士。</p>
+      </div>
+      <div class="card">
+        <h3>工作经历</h3>
+        <p>曾在贸易公司担任会计，具备财务及贸易业务相关经验。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>欢迎交流与合作</p>
+    <div class="contact-number">☎ 6583674267</div>
+  </section>
+
+  <footer>© 2026 Wendy. All Rights Reserved.</footer>
+</body>
+</html>
